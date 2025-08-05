@@ -1,0 +1,19 @@
+/*Main style for all page */
+body {
+    background-color: #f8f9fa; /*light background */
+    front-family:'Segoe UI', sans-serf; /* modern font */
+    color: #333;
+}
+h1, h2, h4 {
+    color: #004085; /* strong blue for headings */
+}
+img {
+    max-width: 100%;
+    border-radius: 12pX; /* smooth rounded corner */
+}
+button, btn {
+    border-radius: 8px;
+}
+nav a. nav-link {
+    color: #ffffff !important;
+}
